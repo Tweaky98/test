@@ -1,0 +1,23 @@
+{
+  "name": "daot-ranked",
+  "private": true,
+  "type": "module",
+  "description": "DAOT Ranked — official competitive platform for Danny's Attack on Titan Minecraft server",
+  "scripts": {
+    "dev": "vite",
+    "api": "node scripts/dev-server.mjs",
+    "build": "vite build",
+    "preview": "node scripts/dev-server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "framer-motion": "^11.15.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
